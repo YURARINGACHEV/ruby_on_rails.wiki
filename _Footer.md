@@ -1,1 +1,1 @@
-https://app.diagrams.net/#
+https://app.diagrams.net/#HYURARINGACHEV%2Fruby_on_rails%2Fmaster%2FUntitled%20Diagram.drawio
